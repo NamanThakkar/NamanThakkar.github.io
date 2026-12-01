@@ -16,19 +16,31 @@
     .avatar { width: 90px; height: 90px; border-radius: 50%; display: block; }
     .header { display: flex; align-items: center; gap: 1.25rem; }
     .header h1 { margin: 0; }
+    .header p { margin: 0; }
     .avatar-link { display: inline-block; border-radius: 50%; overflow: hidden; line-height: 0; }
   </style>
 </head>
 <body>
-   <div class="header">
+  <div class="header">
     <a class="avatar-link" href="https://github.com/radicalcourse" title="Mindfulness symbol by Giedrius Cibulskis (open source)" target="_blank" rel="noopener">
-    <img src="assets/avatar.png" alt="Mindfulness symbol by Giedrius Cibulskis" class="avatar">
+      <img src="assets/avatar.png" alt="Mindfulness symbol by Giedrius Cibulskis" class="avatar">
     </a>
-  <h1>Naman Thakkar</h1>
+    <div>
+      <h1>Naman Thakkar</h1>
+      <p class="muted">BS-MS student, IISER Pune</p>
+    </div>
   </div>
+
   <h2>Contact</h2>
-  <p>
-    Email: thakkar.namanketan [at] students.iiserpune.ac.in<br>
+   <p>
+    <a id="email" href="#">Email</a> ·
+    <a href="https://github.com/NamanThakkar">GitHub</a>
   </p>
+  <script>
+    const user = "thakkar.namanketan", domain = "students.iiserpune.ac.in";
+    document.getElementById("email").href = "mailto:" + user + "@" + domain;
+    document.getElementById("email").textContent = user + "@" + domain;
+  </script>
+  <noscript><p class="muted">thakkar.namanketan [at] students.iiserpune.ac.in</p></noscript>
 </body>
 </html>
